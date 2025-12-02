@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.olchadan{
+    width: 95%;
+    margin-left:35px;
+    margin-right: 25px;
+    height: 60px;
+}
+.olchadan:hover{
+    cursor: pointer;
+}
+.olchaboshi{
+    background-color: red;
+    height: 50px;
+    padding-left: 35px;gap: 10px;
+    
+    
+    
+}
+.olbtn{
+    height: 30px;
+    font-size: 15px;
+    border-radius: 10px;
+    margin-top: 10px;transition: all 500ms ease;
+    
+}
+.olbtn2{
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 130px;
+    border-color: white;
+    color: white;
+    background-color: red;
+}
+.olbtn1{
+    width: 160px;
+    background-color: white;
+    border-color: white;
+    color: red;
+
+}
+.olbtn3{
+    width: 160px;
+    background-color: white;
+    border-color: white;
+    color: red;
+
+}
+.olbtn1:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.olbtn2:hover{
+    background-color: white;
+    color: red;
+    cursor: pointer;
+}
+.olbtn3:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.xarita{
+    border: none;
+    color: white;
+    background-color: red;
+    font-size: 15px;
+    margin-left: 30px;transition: all 500ms ease;
+}
+.xarita:hover{
+    color: grey;
+    cursor: pointer;
+}
+.raqam{
+    border: none;
+    color: white;
+    background-color: red;
+    font-size: 20px;
+    margin-left: 350px;transition: all 500ms ease;
+    
+}
+.raqam:hover{
+    color: grey;
+    cursor: pointer;
+}
+.soting{
+    width: 160px;
+    background-color: white;
+    border-color: white;
+    color: red;
+    margin-left: 20px;
+    transition: all 500ms ease;
+}
+.soting:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.uzbrus{
+    color: grey;
+    border: none;
+    font-size: 15px;
+    background-color: red;
+    margin-left: 15px;
+}
+.uzbrus:hover{
+    color: white;
+    cursor: pointer;
+    transition: all 500ms ease;
+    
+}
+.uzbrus:focus{
+    color: white;
+    
+}
+.olchaboshi2{
+    height: 60px;
+    background-color: white;
+    margin-top: 20px;
+    color: red;
+    display: flex;
+    
+    
+}
+.olchaolcha{
+    font-size: 50px;
+    margin-left: 35px;
+}
+.katalog{
+    margin-left: 40px;
+    height: 45px;
+    margin-top: 7.5px;
+    width: 150px;
+    border-radius: 10px ;
+    
+
+}
+.katalo{
+    margin-left: 8px;
+    margin-bottom: 30px;
+    font-size: 25px;
+}
+.katalog:hover{
+    border-color: red;
+    color: red;
+    cursor: pointer;
+}
+.formsearch{ 
+    width: 700px;
+    height: 45px;
+}
+.formsearch {
+    margin-top: 7.5px;
+    margin-left: 35px;
+    border-radius: 10px;
+    padding-left:12px ;
+    font-size: 18px;
+    position: relative;
+    
+}
+.kattarasm{
+    border-radius: 30px;
+    margin-left: 35px;
+    margin-top: 75px;
+    width: 1500px;
+}
+.kattarasmvayoni{
+    display: flex;
+}
+.kichcard{
+    margin-top: 75px;
+    border-color:red ;
+    background-color: black;
+}
+.search2{
+    width: 50px;
+    height: 30px;
+    color: white;
+    background-color: red;
+    margin-top: 13px;
+    border-radius: 8px;
+    position: absolute;
+    top: 135px;
+    left: 1025px;
+}
+.search2:hover{
+    cursor: pointer;
+    
+}
+.taqqoslash{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    color: black;
+    margin-left: 35px;
+    background-color: white;
+}
+.taqqoslash:hover{
+    color: red;
+    cursor: pointer;
+}
+.sevimlilar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    color: black;
+    margin-left: 35px;
+    background-color: white;
+}
+.sevimlilar:hover{
+    color: red;
+    cursor: pointer;
+}
+.savats{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    color: black;
+    margin-left: 35px;
+    background-color: white;
+}
+.savats:hover{
+    color: red;
+    cursor: pointer;
+}
+.kirish{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    color: black;
+    margin-left: 35px;
+    background-color: white;
+}
+.kirish:hover{
+    color: red;
+    cursor: pointer;
+}
+.yumaloq11{
+    flex-direction: column;
+
+
+}
+.yumaloq:hover{
+    color: red;
+    cursor: pointer;
+}
+.yuma{
+    display: flex;justify-content: center;
+    gap: 20px;
+}
+.sotuvcard{
+    display: flex;justify-content: center;gap: 20px;
+}
+.xarsotuv img{
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+    margin: 30px 25px 30px 25px;
+}
+.xarsotuv{
+    width: 250px;
+    height: 600px;
+    text-align: center;
+
+}
+.xarsotuv b{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.sotuvname{
+    font-size: 22px;
+    height: 70px;
+}
+.sotuvmuddat{
+    height: 25px;
+    width: 150px;
+    background-color: yellow;
+    margin-top: 15px;
+    padding-top: 2px;
+    padding-left: 3px;
+    border-radius: 5px;
+    margin-left: 50px;
+}
